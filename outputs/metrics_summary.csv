@@ -1,0 +1,4 @@
+Model,CV_Accuracy_Mean,CV_Accuracy_Std,Test_Accuracy,Precision_Macro,Recall_Macro,F1_Macro
+Random Forest,0.9938,0.0061,0.9955,0.9957,0.9955,0.9955
+Decision Tree,0.9852,0.0068,0.9795,0.9806,0.9795,0.9794
+"kNN (k=5, Scaled)",0.9653,0.0121,0.9795,0.9804,0.9795,0.9793
