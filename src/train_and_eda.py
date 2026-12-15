@@ -27,9 +27,9 @@ from sklearn.tree import DecisionTreeClassifier
 
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-DATA_PATH = ROOT_DIR / "Crop_recommendation.csv"
-FIG_DIR = ROOT_DIR / "outputs" / "figures"
-OUT_DIR = ROOT_DIR / "outputs"
+DATA_PATH = ROOT_DIR / "data" / "Crop_recommendation.csv"
+FIG_DIR = ROOT_DIR / "hasil" / "figures"
+OUT_DIR = ROOT_DIR / "hasil"
 
 FEATURE_COLS = ["N", "P", "K", "temperature", "humidity", "ph", "rainfall"]
 TARGET_COL = "label"
